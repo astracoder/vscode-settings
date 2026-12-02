@@ -3,3 +3,5 @@
 <p>
   I created this repository just to keep my changes in my VSCODE's settings.json as a history. Feel free to use it too 😎🙌
 </p>
+
+<img src="imageSettings.png" >
