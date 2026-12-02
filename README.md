@@ -5,3 +5,4 @@
 </p>
 
 <img src="imageSettings.png" >
+<img src="imageVSCODE">
